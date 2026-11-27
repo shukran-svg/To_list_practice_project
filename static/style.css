@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #30afef;
+    color: #010d13;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+header, .header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 28px;
+}
+
+.add-section,
+.update-section,
+.delete-section,
+.task-container {
+    background: #eff0f3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+form p {
+    margin-bottom: 12px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #0b56ba;
+    border-radius: 4px;
+}
+
+.btn,
+button[type="submit"] {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    background: #09344a;
+    color: #fff;
+}
+
+.add-btn,
+.update-btn {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.back-btn,
+.cancel-delete {
+    background: #6c757d;
+}
+
+.edit-btn {
+    background: #133a6e;
+    color: #ffffff;
+}
+
+.confirm-delete,
+.task-buttons a[href*="delete"] {
+    background: #dc3545;
+    color: #fff;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-card:last-child {
+    border-bottom: none;
+}
+
+.task-title {
+    font-size: 18px;
+    content: ">";
+    color: #010d13;
+    margin-right: 6px;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.no-task {
+    text-align: center;
+    color: #888;
+}
+
+.delete-section {
+    text-align: center;
+}
+
+.delete-message {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.delete-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
